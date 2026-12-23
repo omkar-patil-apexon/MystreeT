@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 350" role="img" aria-label="Original sneaker illustration">
+ <defs><linearGradient id="upper" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#fffdf6"/><stop offset="1" stop-color="#bec6c0"/></linearGradient><linearGradient id="sole" x2="0" y2="1"><stop stop-color="#fffcf1"/><stop offset="1" stop-color="#d2cdbd"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter></defs>
+ <ellipse cx="253" cy="275" rx="161" ry="13" fill="#273c2b" opacity=".13" filter="url(#shadow)"/>
+ <g transform="rotate(-8 250 200)">
+ <path d="M102 231 Q99 246 111 253 Q145 268 244 269 L396 265 Q421 262 425 247 L423 233Z" fill="#d8d4c6"/>
+ <path d="M101 219 Q96 230 104 242 Q131 257 238 258 L397 252 Q419 250 426 237 L420 221Z" fill="url(#sole)" stroke="#c4bfb0" stroke-width="1.5"/>
+ <path d="M126 167 L145 145 Q156 147 171 157 Q188 169 208 149 L224 155 L270 183 Q313 200 366 203 Q399 206 416 219 Q424 225 416 234 Q392 247 300 242 L192 244 Q120 240 103 226 Q106 201 126 167Z" fill="url(#upper)" stroke="#b9b9ac" stroke-width="1.5"/>
+ <path d="M129 169 Q147 188 184 187 Q201 178 209 153 L191 151 Q180 169 161 153 L145 145Z" fill="#d8d4c6"/>
+ <path d="M106 209 Q120 194 130 169 L160 190 L151 228 L110 226Z" fill="#606f72" opacity=".86"/>
+ <path d="M162 191 Q190 187 211 163 L267 193 L255 210 L205 192 L186 231 L153 227Z" fill="#bec6c0" stroke="#c1c1b4"/>
+ <path d="M165 211 Q218 212 244 187 Q268 204 323 216 Q279 231 232 224 L192 235Z" fill="#606f72"/>
+ <path d="M216 156 L277 188 L260 207 L206 176Z" fill="#bec6c0" stroke="#b6b9ab"/>
+ <path d="M220 167l28 5m-22 3 29 6m-23 3 29 6m-22 2 26 6" fill="none" stroke="#fcfaf1" stroke-width="5" stroke-linecap="round"/>
+ <path d="M326 204 Q333 219 322 240 Q386 244 416 234 Q429 222 397 212Z" fill="#bec6c0" stroke="#c3c0b2"/>
+ <path d="M331 214 Q361 209 394 218M329 221 Q366 216 401 226" fill="none" stroke="#b1b4a6" stroke-width="1" stroke-dasharray="2 4"/>
+ <path d="M112 231 Q176 251 272 249 L407 243" fill="none" stroke="#bcb8a9" stroke-width="1.2"/>
+ <path d="M120 248v8m17-4v8m18-5v8m18-5v8m18-5v8m18-5v8m18-6v8m18-7v8m18-7v8m18-8v8m18-8v8m18-8v8m18-9v8m18-9v8m18-9v8" stroke="#c5c0b1" stroke-width="2"/>
+ <path d="M128 182l8 5m-11 3 8 5m-11 3 8 5" stroke="#fff" stroke-width="1" opacity=".5"/>
+ </g></svg>
